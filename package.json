@@ -59,7 +59,7 @@
     "pug-loader": "^2.4.0",
     "pug-plain-loader": "^1.0.0",
     "svg-sprite-loader": "^4.1.6",
-    "svgo": "1.0.5",
+    "svgo": "2.8.4",
     "vue-template-compiler": "^2.6.10"
   }
 }
